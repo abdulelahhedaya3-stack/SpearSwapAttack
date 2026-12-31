@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "spearswap",
+  "version": "1.0.0",
+  "name": "SpearSwapAttack",
+  "description": "Auto-attacks when you switch to a spear (singleplayer only). Made by mr_sl5",
+  "environment": "client",
+  "entrypoints": { "client": ["com.mrsl5.spearswap.SpearSwapAttack"] },
+  "depends": { "minecraft": "1.21.11", "fabric-api": "*" }
+}
